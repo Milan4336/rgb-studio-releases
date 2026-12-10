@@ -1,7 +1,7 @@
 {
-  "notes": "Smooth colours on the Evofox Ronin (1A2C:A157), with no flashing. Searching reactive in Discover finds every effect that reacts to typing.",
-  "sha256": "2fef9343a0be648a03e980f7d6f6286a823e23f499e1fcd1b13955e936cee4f7",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.7/RGB-Studio-Setup-1.3.7.exe",
-  "version": "1.3.7",
-  "sig": "OsYXj7Tsv83bXEm1uO+czkH+G51nUy28+QVHGbYZh1AVivxGPzpQytJJUf084cpztNT6IPZtLzf9KUTlHQLaDQ=="
+  "notes": "The keyboard on the Lighting page no longer disappears when a wireless keyboard drops out for a moment.",
+  "sha256": "33dc0fb52efcfd5d9af806af53b859ddb89a73beb11d9307f8bd8b2dd30746d2",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.8/RGB-Studio-Setup-1.3.8.exe",
+  "version": "1.3.8",
+  "sig": "H1NQgdh2H3Cac1eBp4yVedkqjoE5c+h/Xjl5R3ZPdtgfZRaxo6nRMTOVywTZyOn8Meog53qPcukIYYQfVnGzBg=="
 }
