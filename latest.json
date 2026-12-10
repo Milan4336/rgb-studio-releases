@@ -1,7 +1,7 @@
 {
-  "notes": "The open window uses about half the CPU it did.",
-  "sha256": "5dfac8307f827148e3a74c82dd41f747e70b946cb84c63aad5b636c78b2f7e40",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.6/RGB-Studio-Setup-1.4.6.exe",
-  "version": "1.4.6",
-  "sig": "mMvVcQ9pveTCY2p1uQcu69WeAoOMaPR45GjQEvxZbHASr4NDF6q9jTFtRjHM4qozSgYDTN1IHfQera7gO/feBQ=="
+  "notes": "Bounce, Skyrocket, Plasma globe and Hyperdrive no longer switch themselves off while the app is busy.",
+  "sha256": "b30840c9eb08badc41fda29b3cd9278542634db5d45e5530891dc5dc6028f627",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.7/RGB-Studio-Setup-1.4.7.exe",
+  "version": "1.4.7",
+  "sig": "1bFjILWXQp2tc78sWoKBm1dtPz/ZwNucbnpDGzqHn3OMUulRwUo0yTGHFqjY6vpkC9zgCqubjmAnkk2/npFLBw=="
 }
