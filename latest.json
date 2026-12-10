@@ -1,6 +1,6 @@
 {
-  "version": "1.2.6",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.6/RGB-Studio-Setup-1.2.6.exe",
-  "sha256": "cf7e8859983a9bf3280cb7f0fb13012a9bcdcbdddbb761cb300ebeb961fe9970",
-  "notes": "Change an effect's color straight from the Now playing bar. Colored keys keep the effect running in your color. Ctrl+Z and Ctrl+Y undo and redo."
+  "version": "1.2.7",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.7/RGB-Studio-Setup-1.2.7.exe",
+  "sha256": "",
+  "notes": "Uses far less CPU. Phone remote: QR code fixed, pairing fixed, and the phone can now reach every control. On/off effect settings show up, and choosing an effect opens its settings."
 }
