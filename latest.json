@@ -1,7 +1,7 @@
 {
-  "notes": "A Reset button puts an effect's settings back to how it comes. 8 new reactive effects by Milnix in Discover.",
-  "sha256": "89feb6506830c875f3a894dddd9a2ef6107bae85b2e5646e7b8170392242c768",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.9/RGB-Studio-Setup-1.3.9.exe",
-  "version": "1.3.9",
-  "sig": "HZqTLbjfNQck2cGHPYDkmLIkjjr5PCxsRFFu+FXb9XBRP1Om9CEjxaL7hgImcPigfOhvgxUaH+oeu+dxD7VgAQ=="
+  "notes": "Add effect in Discover: make your own effects with any AI, try them on your keyboard and publish them for everyone.",
+  "sha256": "ced642fcb30c37ef74c18c44302bfc3c54c5699d86007cf278c2c043dcc7e941",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.0/RGB-Studio-Setup-1.4.0.exe",
+  "version": "1.4.0",
+  "sig": "YpApMNTnNlrvOCWztBM3AGlX6G/4QwrwE1hngpus6ohRn48qz8HySXm6o5fa8dFhUC8lo8pKBmOe3TAa5LACDg=="
 }
