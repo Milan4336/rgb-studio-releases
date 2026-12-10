@@ -1,6 +1,6 @@
 {
-  "version": "1.2.5",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.5/RGB-Studio-Setup-1.2.5.exe",
-  "sha256": "6a6af98ee8e7c6fabb3a6d9477f62d93bc4e57fe7933e537b9713efe8bfee2a7",
-  "notes": "Smooth lighting at up to 60 frames a second, with no typing delay and no flicker. Built-in keyboard effects carry their real names."
+  "version": "1.2.6",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.6/RGB-Studio-Setup-1.2.6.exe",
+  "sha256": "cf7e8859983a9bf3280cb7f0fb13012a9bcdcbdddbb761cb300ebeb961fe9970",
+  "notes": "Change an effect's color straight from the Now playing bar. Colored keys keep the effect running in your color. Ctrl+Z and Ctrl+Y undo and redo."
 }
