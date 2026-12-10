@@ -1,7 +1,7 @@
 {
-  "notes": "Discover shows effects by creators first, with View all for each section. Creator effects load even when milnix.dev is slow.",
-  "sha256": "3a3390550e8f4d9f40592e15b5b24cc8896b7a3fbde62d2c3bb483403e2d1dc6",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.3/RGB-Studio-Setup-1.4.3.exe",
-  "version": "1.4.3",
-  "sig": "QepntB+zgOGZJxLwZM1BSlx7KonD7FQKycpTDxDiHKsRk6NfGtRdECHCmODo/EZlbomxMB79wZZ5pS7i6Vi8CQ=="
+  "notes": "Uses far less memory and CPU while minimized or in the tray.",
+  "sha256": "60a1adfcd09eba1696e5903050478f3762de65483fc115a234ae98a13c94bcbc",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.4/RGB-Studio-Setup-1.4.4.exe",
+  "version": "1.4.4",
+  "sig": "1mSe97evAv39wJLYPmjCgUTBw6A4YCC7VfE9OVb+Q5r8QUk2AvKhNxaDlA35lGfkjvESdeOrvFXpGkTEU/+lBg=="
 }
