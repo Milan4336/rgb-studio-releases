@@ -1,6 +1,7 @@
 {
-  "version": "1.2.8",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.8/RGB-Studio-Setup-1.2.8.exe",
-  "sha256": "d4453ced71ea0d21299622a4690e51ff02388db84380175c48faeef9708cead0",
-  "notes": "Uses much less CPU, also during games. Brightness for single keys. Your keyboard's own brightness and effect keys work while RGB Studio runs. Crisper pairing code for the phone app."
+  "notes": "A new cinematic look. Discover: new effects by Milnix and effects shared by people using RGB Studio. Share your own effects from My effects.",
+  "sha256": "c15701859d05c5d392c8980b2603be3a7d7769149773e5cbca35798092558e04",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.0/RGB-Studio-Setup-1.3.0.exe",
+  "version": "1.3.0",
+  "sig": "1tzCFKYC+3TvkrbIWpoSn9iw3E6LsY1IIbMPCUYDjQ3W49wrTq8S/RUSrCDgcq7H4I5f3EzuMAgH+EzHPvrgBw=="
 }
