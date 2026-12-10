@@ -1,7 +1,7 @@
 {
-  "notes": "Music effects react to your music app only, not to games, calls or notifications. Change it in Settings.",
-  "sha256": "b99287d43ed33a0937cc38903de8f4f5cbfc0e932fdb055ebb8b9477a30b9623",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.1/RGB-Studio-Setup-1.4.1.exe",
-  "version": "1.4.1",
-  "sig": "ONbh1Ich1nmPgXsVznzKbHs8wZLrnN94V0WLFwjhQ80HW90OSfwbg9zVEeF//f7ySVxXePTDPshJBG8EIGeCBg=="
+  "notes": "Fixes 1.4.1 showing 'Engine not running'.",
+  "sha256": "bb0114bb30460d47114d5f5a329ee73760e55135fbedeb5576e56dbbb88c821f",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.2/RGB-Studio-Setup-1.4.2.exe",
+  "version": "1.4.2",
+  "sig": "XbQPBdJXuzehhGASEMvl7xqPbcRD75AutvLTUf/ek1ymXndWTtmOmuyETR4L0bDu7xL+P6JKi4UxZGr0VNKMBQ=="
 }
