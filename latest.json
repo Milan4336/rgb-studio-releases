@@ -1,7 +1,7 @@
 {
-  "notes": "Works with the other Evofox Ronin (USB 1A2C:A157), with its battery level. Quit and delete questions use the app's own dialog.",
-  "sha256": "d35a306897f74e11e7024c7a9379bb07a93129fa270173aeb78e59ce39f3c5f6",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.1/RGB-Studio-Setup-1.3.1.exe",
-  "version": "1.3.1",
-  "sig": "gvhJ409/Yr8KdEG8zlrZw9X8XiLUtVZoGgBI31AmEwq4CIxXWrRKi9iWU0uzI3Rq/EFRpDz224cfnaXfyO8/Aw=="
+  "notes": "Hover an effect in Discover to see it on your keyboard, and Get plays it too. Eight new reactive effects by Milnix, a refresh button in Discover, and firework bursts in every color.",
+  "sha256": "e65b2034ac36ae481e77d6c7fc1b84d870341efca09aa0c6c1bc390409d77ab6",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.2/RGB-Studio-Setup-1.3.2.exe",
+  "version": "1.3.2",
+  "sig": "3kbftG3FW8Kv3qMClLXU72Ng1cv5x286+g90ieWUhyXEoUupLvCqcphtMjkxVvNkFwE7YB9F5yCjPY41dJe1Dw=="
 }
