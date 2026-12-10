@@ -1,7 +1,7 @@
 {
-  "notes": "The keyboard on the Lighting page no longer disappears when a wireless keyboard drops out for a moment.",
-  "sha256": "33dc0fb52efcfd5d9af806af53b859ddb89a73beb11d9307f8bd8b2dd30746d2",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.8/RGB-Studio-Setup-1.3.8.exe",
-  "version": "1.3.8",
-  "sig": "H1NQgdh2H3Cac1eBp4yVedkqjoE5c+h/Xjl5R3ZPdtgfZRaxo6nRMTOVywTZyOn8Meog53qPcukIYYQfVnGzBg=="
+  "notes": "A Reset button puts an effect's settings back to how it comes. 8 new reactive effects by Milnix in Discover.",
+  "sha256": "89feb6506830c875f3a894dddd9a2ef6107bae85b2e5646e7b8170392242c768",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.9/RGB-Studio-Setup-1.3.9.exe",
+  "version": "1.3.9",
+  "sig": "HZqTLbjfNQck2cGHPYDkmLIkjjr5PCxsRFFu+FXb9XBRP1Om9CEjxaL7hgImcPigfOhvgxUaH+oeu+dxD7VgAQ=="
 }
