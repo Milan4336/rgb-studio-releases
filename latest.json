@@ -1,7 +1,7 @@
 {
-  "notes": "Uses far less memory and CPU while minimized or in the tray.",
-  "sha256": "60a1adfcd09eba1696e5903050478f3762de65483fc115a234ae98a13c94bcbc",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.4/RGB-Studio-Setup-1.4.4.exe",
-  "version": "1.4.4",
-  "sig": "1mSe97evAv39wJLYPmjCgUTBw6A4YCC7VfE9OVb+Q5r8QUk2AvKhNxaDlA35lGfkjvESdeOrvFXpGkTEU/+lBg=="
+  "notes": "Discover lists By Milnix first, then By creators, then Community.",
+  "sha256": "e46f9603376cc61ce70d7cbed03d19542fcb13e6b376dae9f7188ae3896beec8",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.5/RGB-Studio-Setup-1.4.5.exe",
+  "version": "1.4.5",
+  "sig": "5iXru3L2FMKKdaNsE7koIcaticQBocH2hOSPyY1yA6mzIgViTdkLs3m5f4akph78zR7MoesAvS621EERjMrwAg=="
 }
