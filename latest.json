@@ -1,7 +1,7 @@
 {
-  "notes": "Fixes 1.4.1 showing 'Engine not running'.",
-  "sha256": "bb0114bb30460d47114d5f5a329ee73760e55135fbedeb5576e56dbbb88c821f",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.2/RGB-Studio-Setup-1.4.2.exe",
-  "version": "1.4.2",
-  "sig": "XbQPBdJXuzehhGASEMvl7xqPbcRD75AutvLTUf/ek1ymXndWTtmOmuyETR4L0bDu7xL+P6JKi4UxZGr0VNKMBQ=="
+  "notes": "Discover shows effects by creators first, with View all for each section. Creator effects load even when milnix.dev is slow.",
+  "sha256": "3a3390550e8f4d9f40592e15b5b24cc8896b7a3fbde62d2c3bb483403e2d1dc6",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.3/RGB-Studio-Setup-1.4.3.exe",
+  "version": "1.4.3",
+  "sig": "QepntB+zgOGZJxLwZM1BSlx7KonD7FQKycpTDxDiHKsRk6NfGtRdECHCmODo/EZlbomxMB79wZZ5pS7i6Vi8CQ=="
 }
