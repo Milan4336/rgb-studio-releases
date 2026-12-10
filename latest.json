@@ -1,7 +1,7 @@
 {
-  "notes": "Add effect in Discover: make your own effects with any AI, try them on your keyboard and publish them for everyone.",
-  "sha256": "ced642fcb30c37ef74c18c44302bfc3c54c5699d86007cf278c2c043dcc7e941",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.0/RGB-Studio-Setup-1.4.0.exe",
-  "version": "1.4.0",
-  "sig": "YpApMNTnNlrvOCWztBM3AGlX6G/4QwrwE1hngpus6ohRn48qz8HySXm6o5fa8dFhUC8lo8pKBmOe3TAa5LACDg=="
+  "notes": "Music effects react to your music app only, not to games, calls or notifications. Change it in Settings.",
+  "sha256": "b99287d43ed33a0937cc38903de8f4f5cbfc0e932fdb055ebb8b9477a30b9623",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.1/RGB-Studio-Setup-1.4.1.exe",
+  "version": "1.4.1",
+  "sig": "ONbh1Ich1nmPgXsVznzKbHs8wZLrnN94V0WLFwjhQ80HW90OSfwbg9zVEeF//f7ySVxXePTDPshJBG8EIGeCBg=="
 }
