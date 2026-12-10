@@ -1,7 +1,7 @@
 {
-  "notes": "A new cinematic look. Discover: new effects by Milnix and effects shared by people using RGB Studio. Share your own effects from My effects.",
-  "sha256": "c15701859d05c5d392c8980b2603be3a7d7769149773e5cbca35798092558e04",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.0/RGB-Studio-Setup-1.3.0.exe",
-  "version": "1.3.0",
-  "sig": "1tzCFKYC+3TvkrbIWpoSn9iw3E6LsY1IIbMPCUYDjQ3W49wrTq8S/RUSrCDgcq7H4I5f3EzuMAgH+EzHPvrgBw=="
+  "notes": "Works with the other Evofox Ronin (USB 1A2C:A157), with its battery level. Quit and delete questions use the app's own dialog.",
+  "sha256": "d35a306897f74e11e7024c7a9379bb07a93129fa270173aeb78e59ce39f3c5f6",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.1/RGB-Studio-Setup-1.3.1.exe",
+  "version": "1.3.1",
+  "sig": "gvhJ409/Yr8KdEG8zlrZw9X8XiLUtVZoGgBI31AmEwq4CIxXWrRKi9iWU0uzI3Rq/EFRpDz224cfnaXfyO8/Aw=="
 }
