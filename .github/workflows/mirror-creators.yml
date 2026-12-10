@@ -1,0 +1,26 @@
+# Copies RGB Studio's creator effects from milnix.dev into creators.json here, for people whose connection
+# to milnix.dev is slow. Every effect in it is signed by its creator; the app checks each signature itself.
+name: Mirror creator effects
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: mirror-creators
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the list
+        run: |
+          curl -fsS --retry 3 --max-time 60 "https://milnix.dev/api/effects/creators" -o new.json
+          jq -e 'type == "array"' new.json > /dev/null
+          jq . new.json > creators.json && rm new.json
+      - name: Commit if it changed
+        run: |
+          git add creators.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git -c user.name="milnix-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Creator effects: mirror from milnix.dev"
+          git push
