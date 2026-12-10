@@ -1,7 +1,7 @@
 {
-  "notes": "Hover an effect in Discover to see it on your keyboard, and Get plays it too. Eight new reactive effects by Milnix, a refresh button in Discover, and firework bursts in every color.",
-  "sha256": "e65b2034ac36ae481e77d6c7fc1b84d870341efca09aa0c6c1bc390409d77ab6",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.2/RGB-Studio-Setup-1.3.2.exe",
-  "version": "1.3.2",
-  "sig": "3kbftG3FW8Kv3qMClLXU72Ng1cv5x286+g90ieWUhyXEoUupLvCqcphtMjkxVvNkFwE7YB9F5yCjPY41dJe1Dw=="
+  "notes": "Reactive effects are tagged in Discover, and the newest effects by Milnix come first.",
+  "sha256": "3eefdb57cfd032da4b83fbc543138d4b6ae88e620fbf3d5628b02ff77d6af7e6",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.3/RGB-Studio-Setup-1.3.3.exe",
+  "version": "1.3.3",
+  "sig": "PRo4XljryPR6+yhUsBvuvJrQkYP7IjnrBSCoGlybO5ZOx3BS52M3x8IMK9kiIy5UN3UYLtPfaEb6DplXL7LGCw=="
 }
