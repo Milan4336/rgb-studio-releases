@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.4/RGB-Studio-Setup-1.2.4.exe",
-  "sha256": "03a0cdf313795c4c32574ce5895d5eb9c48ac5ca2f5bed4d63079f4437b78c1e",
-  "notes": "Adds the keyboard's own effects, which run with no typing delay and no flicker, and a log for updates that fail."
+  "version": "1.2.5",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.2.5/RGB-Studio-Setup-1.2.5.exe",
+  "sha256": "6d686dc22ee42af6d5c069542b019ad3ba0743c2e22226eb86ab538a264fe82e",
+  "notes": "Smooth lighting at up to 60 frames a second, with no typing delay and no flicker. Built-in keyboard effects carry their real names."
 }
