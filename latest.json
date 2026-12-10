@@ -1,7 +1,7 @@
 {
-  "notes": "Reactive effects are tagged in Discover, and the newest effects by Milnix come first.",
-  "sha256": "3eefdb57cfd032da4b83fbc543138d4b6ae88e620fbf3d5628b02ff77d6af7e6",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.3/RGB-Studio-Setup-1.3.3.exe",
-  "version": "1.3.3",
-  "sig": "PRo4XljryPR6+yhUsBvuvJrQkYP7IjnrBSCoGlybO5ZOx3BS52M3x8IMK9kiIy5UN3UYLtPfaEb6DplXL7LGCw=="
+  "notes": "Only one copy of RGB Studio runs at a time, and the Evofox Ronin (1A2C:A157) keeps every key on RGB Studio's colours.",
+  "sha256": "acdc31b27efa61973556a81ffd84751d3a86fcab36e748a0ca429df27009df21",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.4/RGB-Studio-Setup-1.3.4.exe",
+  "version": "1.3.4",
+  "sig": "LC2vJol4UwrTtim8KwVIoeZrermxT+5sieCEpHogdSXhQm2MyU9zaJQPDkjHpj80KL68x1E0OJqZCMAXYuwMDg=="
 }
