@@ -1,7 +1,7 @@
 {
-  "notes": "Fixes white flashes on the Evofox Ronin (1A2C:A157) behind every effect.",
-  "sha256": "88d2cd140d7e2ba17f6801a6aff6f1947fa0ecc2c75c4edfcb0127a0e6923323",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.6/RGB-Studio-Setup-1.3.6.exe",
-  "version": "1.3.6",
-  "sig": "TBFvVIMoj5OWIR7osMLFVKBNv9Q3houVpfBoW65DUFBowAp8J8eUvpkAEiuYu58NYoAFx2sk4E2dMg8zZaVUBw=="
+  "notes": "Smooth colours on the Evofox Ronin (1A2C:A157), with no flashing. Searching reactive in Discover finds every effect that reacts to typing.",
+  "sha256": "2fef9343a0be648a03e980f7d6f6286a823e23f499e1fcd1b13955e936cee4f7",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.3.7/RGB-Studio-Setup-1.3.7.exe",
+  "version": "1.3.7",
+  "sig": "OsYXj7Tsv83bXEm1uO+czkH+G51nUy28+QVHGbYZh1AVivxGPzpQytJJUf084cpztNT6IPZtLzf9KUTlHQLaDQ=="
 }
