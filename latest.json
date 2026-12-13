@@ -1,7 +1,7 @@
 {
-  "notes": "The Evofox Ronin now works with RGB Studio: effects play on the keyboard live, with no typing lag.",
-  "sha256": "46f1af40c5e63198773d2199781457d1f8a260f546f521dd0c7af02fba731992",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.8/RGB-Studio-Setup-1.4.8.exe",
-  "version": "1.4.8",
-  "sig": "RA6rYpb4IMApiAO0kCbnGEq1FAR4/mRSM8lZp5Dg5MgoQpPMnB5uAq7WfNjLMdrDOu2PiEE+puVOS7iZEWH+DA=="
+  "notes": "Shows the Evofox Ronin's battery level next to Keyboard connected.",
+  "sha256": "a071d948c18e06c4c7df150fffd7f5e2075c6f7a6ff7476c9640fbcd65949925",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.9/RGB-Studio-Setup-1.4.9.exe",
+  "version": "1.4.9",
+  "sig": "6dP8e1JWsaz9UMeuVgRA/sSsxgFTz/yq9UM6QVUcMKxFRbxZedZ8DOclMn7cfQOzf8hsbeIo9JYF5BD5S0X6Dw=="
 }
