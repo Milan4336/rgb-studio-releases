@@ -1,7 +1,7 @@
 {
-  "notes": "Bounce, Skyrocket, Plasma globe and Hyperdrive no longer switch themselves off while the app is busy.",
-  "sha256": "b30840c9eb08badc41fda29b3cd9278542634db5d45e5530891dc5dc6028f627",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.7/RGB-Studio-Setup-1.4.7.exe",
-  "version": "1.4.7",
-  "sig": "1bFjILWXQp2tc78sWoKBm1dtPz/ZwNucbnpDGzqHn3OMUulRwUo0yTGHFqjY6vpkC9zgCqubjmAnkk2/npFLBw=="
+  "notes": "The Evofox Ronin now works with RGB Studio: effects play on the keyboard live, with no typing lag.",
+  "sha256": "46f1af40c5e63198773d2199781457d1f8a260f546f521dd0c7af02fba731992",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.8/RGB-Studio-Setup-1.4.8.exe",
+  "version": "1.4.8",
+  "sig": "RA6rYpb4IMApiAO0kCbnGEq1FAR4/mRSM8lZp5Dg5MgoQpPMnB5uAq7WfNjLMdrDOu2PiEE+puVOS7iZEWH+DA=="
 }
