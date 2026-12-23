@@ -1,7 +1,7 @@
 {
-  "notes": "Shows the Evofox Ronin's battery level next to Keyboard connected.",
-  "sha256": "a071d948c18e06c4c7df150fffd7f5e2075c6f7a6ff7476c9640fbcd65949925",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.9/RGB-Studio-Setup-1.4.9.exe",
-  "version": "1.4.9",
-  "sig": "6dP8e1JWsaz9UMeuVgRA/sSsxgFTz/yq9UM6QVUcMKxFRbxZedZ8DOclMn7cfQOzf8hsbeIo9JYF5BD5S0X6Dw=="
+  "notes": "A new look: RGB Studio has a new icon.\nNew effects: Spread, plus Sound wave, VU meter, Frequency zones, Music rain, Beat fireworks and Music aura, which move with your music.\nThe Evofox Ronin works through its 2.4 GHz dongle, and \"On the keyboard\" lists its built-in effects.\nMeteor Strike no longer switches off when you type fast.",
+  "sha256": "8ff851751eb592e66376b8a4ddebbd4dbf683ec2dc91fe08f168bac505eb4a25",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.4.12/RGB-Studio-Setup-1.4.12.exe",
+  "version": "1.4.12",
+  "sig": "a9aAwss0JSq+h8TnJQ4iEKZ6Nr+PyiDqavbdJo9ytqzznJ1Yx8ioyygVqCsOBq4hb+JbcXinUdGDKeBDfg8sBg=="
 }
