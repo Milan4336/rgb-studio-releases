@@ -1,7 +1,7 @@
 {
-  "notes": "More keyboards: RGB Studio now lights many keyboards that use the same chip as the Evofox Ronin, and keyboards and laptops that work with Windows Dynamic Lighting.\nPick your keyboard's size, and the 3D keyboard matches it.\nTell us about your keyboard from the app, so we can add the next ones.",
-  "sha256": "7730d3e8205bff860140f71ebb1fc5c6fa0721e4c537e0aca69a516808a1254a",
-  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.5.0/RGB-Studio-Setup-1.5.0.exe",
-  "version": "1.5.0",
-  "sig": "efjfHZtHoOhVNNHg+k4YS3HYqXQheSX99YJviZODYAlc5mqgsBirvaR+vZeDm2cwCo9n3yGJxiOzJw7NYwaSBg=="
+  "notes": "Tell us about your keyboard: reports now say what RGB Studio can light on your PC, and you can add your email if you'd like a reply.",
+  "sha256": "56f4416d62a2ea8ceae11c6ef87e9b34b0504221b81573166c50ef222fb65a55",
+  "url": "https://github.com/Milan4336/rgb-studio-releases/releases/download/v1.5.1/RGB-Studio-Setup-1.5.1.exe",
+  "version": "1.5.1",
+  "sig": "psgfUNagYSK449MGXO9NnhXs1/h/j3nlW+g6S5BC0m1FB/aFnWxaAyGoPCVV73JP/Q1dmGU+FWNCdJVslOkAAg=="
 }
